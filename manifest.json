@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "files": [
+    { "path": "index.html", "size": 0 },
+    { "path": "css/style.css", "size": 0 },
+    { "path": "js/app.js", "size": 0 },
+    { "path": "js/chat.js", "size": 0 },
+    { "path": "js/panels.js", "size": 0 },
+    { "path": "server.js", "size": 0 },
+    { "path": "start.bat", "size": 0 },
+    { "path": "version.json", "size": 0 }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+.cache/
+amubox_skills.db
+test_tmdb.js
+read_db.py
+read_db2.py
+read_db3.py
+gen_install_50.py
+github_signup.html
